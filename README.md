@@ -10,7 +10,7 @@ Supporting ASCII, block-drawing, and commonly used symbol.
 
 ```
  ░▒▓█─│┌┐└┘├┤┬┴┼
-•°©®™          �
+•°©®™▀▄        �
  !"#$%&'()*+,-./
 0123456789:;<=>?
 @ABCDEFGHIJKLMNO
