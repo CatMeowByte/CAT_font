@@ -9,8 +9,8 @@ A compact 8x4 pixel font designed for small displays.
 Supporting ASCII, block-drawing, and commonly used symbol.
 
 ```
- ░▒▓█─│┌┐└┘├┤┬┴┼
-•°©®™▀▄        �
+    ░▒▓█▀▄°™©® �
+•╴╵╶╷─│┌┐└┘├┤┬┴┼
  !"#$%&'()*+,-./
 0123456789:;<=>?
 @ABCDEFGHIJKLMNO
@@ -21,5 +21,4 @@ pqrstuvwxyz{|}~
 
 ## Credits
 
-Originally created by [Flicker]() specifically for my microcontroller project.  
-Recreated from memory after I lost the original file.
+Originally created by [Flicker]() specifically for my microcontroller project.
